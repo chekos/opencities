@@ -2,83 +2,35 @@
 
 Map: OpenCities, © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0.
 Extract by OpenStreetMap France, 2026-12-23T02:18:51Z. The study area covers part of the urban locality.
-Model dimensions are visual estimates unless the reference documents a height. Recorded OSM heights may also be estimates.
+Vertical dimensions are estimates except where a specific source is given. Recorded OSM heights may also be estimates.
 Terrain adapted from Mapzen Terrain Tiles via AWS. Fuente: INEGI, Relieve continental, 2016.
 USGS 3DEP, GMTED2010 and SRTM, NOAA ETOPO1. Terrain was resampled independently of INEGI.
-The display grid levels the foundations of authored models and blends into the original samples over two cells.
-OSM tree points remain. Generated tree symbols are excluded from the modeled foundations.
+The original display grid levels landmark foundations and blends into the surrounding samples over two cells.
+Mapped tree points remain. Generated tree symbols avoid the original landmark sites.
 
-## Landmark references
+## Reproducible map data
 
-### La Bola del CECUT
+The [source selection](https://github.com/chekos/baja-california-3d/blob/6f4181b0a9718dc08b2d3de2b0494592d437437f/review/opencities-revision/osm/tijuana.json) gives each public way, its coordinates and the 2020 population tag on node/4145201092. Checked 2026-12-30.
+OpenStreetMap France distributed the [Baja California extract](https://download.openstreetmap.fr/extracts/north-america/mexico/).
+Its SHA-256 is `bdde371391c161bc33e26e920392005ae5b508d55f1b9d0ae4a7332f58149458`. The distributor rotates the latest file.
+The official street and about commands read this extract. The read date records processing. Hours and addresses can change.
+Linked records were checked via [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) under CC0. No website or official record was added to the building panel by that step.
 
-The model distinguishes the dome, its two arc-shaped fountain basins, lateral stairs, the hall, Museo de las Californias and El Cubo. Footprints and basin orientation follow OSM. The estimated shell spans about 36 m within a 44 m mapped footprint. The theatre screen is smaller. Heights and finishes are visual approximations. Still basin surfaces do not indicate active water jets. The 36 m and 44 m figures are model estimates, not measurements taken from the pages below.
+## Landmark geometry
 
-Opened 2026-12-30:
+All section outlines use the referenced OSM ways. Neutral colors and renderer window styles are schematic. No third-party photograph, texture, logo or artwork is included.
+The building totals count unique mapped structures and supplemental outlines. Multiple parts of a single structure share one ID. Contributed sections replace their base building at display time. They do not add another building.
 
-- https://sic.cultura.gob.mx/ficha.php?table=centro_cultural&table_id=360 names Centro Cultural Tijuana (CECUT), Domo IMAX, El Cubo and Museo de las Californias. It says the complex was designed by Pedro Ramírez Vázquez and Manuel Rosen Morrison and inaugurated on 20 October 1982, at Paseo de los Héroes 9350. The page does not use the name “La Bola”.
-- https://www.cecut.gob.mx/oit/pdf/manual_organizacion_.pdf downloaded as a PDF. The opened text says the CECUT was designed by Pedro Ramírez Vázquez and that one of its buildings, the Cine Planetario, has a spherical form and an IMAX projection system. The opened text does not use the name “La Bola”.
-- https://commons.wikimedia.org/wiki/File:CECUT_9_-_Flickr_-_Arquitecto_Defecto.jpg says “El CECUT, Centro Cultural Tijuana, la Bola” and “Diseñado por el Arquitecto Pedro Ramírez Vázquez”.
-- https://commons.wikimedia.org/wiki/File:Cecut.jpg names Cecut and Tijuana.
-- https://commons.wikimedia.org/wiki/File:El_Cubo_Tijuana_II.jpg names El Cubo and Tijuana.
-- https://www.openstreetmap.org/way/32455876 names the mapped cinema Cine OMNIMAX.
+- La Bola del CECUT (`w32455876`). Round cinema on the mapped site. The CECUT manual describes its spherical form. The diameter, rise, top and sand tone are illustrative. No facade, stair or image is reproduced.
+  [Shape reference](https://www.cecut.gob.mx/oit/pdf/manual_organizacion_.pdf) checked 2026-12-30.
+- Centro Cultural Tijuana (`w511176426`). The main mapped outline with its approximate builder height. Neutral styling.
+- Museo de las Californias (`w685729074`). Mapped museum outline. Height and finish are schematic.
+- El Cubo (`w685729073`). Single block on the mapped outline. The height is an estimate.
+- Casa de la Cultura (`w743075883`). The mapped outline of the former school. Height and finish are approximate. No architectural ornament.
+- Torre de Agua Caliente (`w972113425`). A cross-shaped base and a plain shaft. The heights and shaft radius are estimates. This is separate from Las Torres.
+- Grand Hotel Tijuana (`w484667407`). One extrusion per mapped tower. The published architectural height of 89.9 m takes precedence over the 110 m OSM tag. Window styling is symbolic.
+  [Architectural height](https://www.skyscrapercenter.com/building/grand-hotel-tijuana/49076) checked 2026-12-30.
+- Torres de Aguacaliente (`w413771906`). One extrusion per mapped tower. The published architectural height of 89.9 m takes precedence over the 110 m OSM tag. Window styling is symbolic.
+  [Architectural height](https://www.skyscrapercenter.com/building/torres-de-aguacaliente/49075) checked 2026-12-30.
 
-The earlier citation https://www.jornada.com.mx/2022/08/02/cultura/a04n1cul returned HTTP 403 on 2026-12-30. The same article opened at https://jornadabc.com.mx/bajacalifornia/celebra-cecut-40-anos-de-ser-el-icono-cultural-y-urbano-de-tijuana/ and names the “Bola” of the Centro Cultural Tijuana, the architects Pedro Ramírez Vázquez and Manuel Rosen, and the Domo IMAX “La Bola”. That page is a newspaper reprint, not a CECUT or Secretaría de Cultura record.
-
-The February 2025 CECUT cartelera PDF and the rendición de cuentas PDF were cited earlier. Their extracted text did not show the phrases previously relied on, so they are not used as support here.
-
-### Casa de la Cultura
-
-The former school in Altamira has an entrance facing the mapped north-east footpath. Brick wings, pale cornices, stairs and a central colonnade follow the frontal photograph. Heights, window grids and rear elevation are illustrative.
-
-- https://sic.cultura.gob.mx/ficha.php?estado_id=2&table=centro_cultural&table_id=876 (checked 2026-12-29)
-- https://commons.wikimedia.org/wiki/File:Casa_de_la_Cultura_en_Tijuana..jpg (checked 2026-12-29)
-
-### Torre de Agua Caliente
-
-This is the 1988 replica at the sports hall of fame, distinct from the Minarete. The lantern orientation and four arm ends follow the mapped outline (© OpenStreetMap contributors, ODbL 1.0). Curved supports, arches, painted frieze, balconies and stepped eaves are visual estimates, including overall height.
-
-- https://afntijuana.info/arte_y_cultura/28998_la_torre_de_agua_caliente_de_tijuana (reference used 2026-12-29, automated recheck 2026-12-30 returned HTTP 406)
-- https://zetatijuana.com/2017/06/el-salon-de-la-fama/ (checked 2026-12-29)
-- https://commons.wikimedia.org/wiki/File:Torre_de_Agua_Caliente.jpg (checked 2026-12-29)
-
-### Las Torres de Agua Caliente
-
-Both buildings have a published architectural height of 89.9 m. This overrides conflicting 110 m tags on the two OSM ways. The center of the shared base bounds anchors both towers. The shared podium, faceted crowns, vertical fins and glazing are approximate. Only the two overall heights are documented.
-
-- https://www.skyscrapercenter.com/building/grand-hotel-tijuana/49076 (checked 2026-12-29)
-- https://www.skyscrapercenter.com/building/torres-de-aguacaliente/49075 (checked 2026-12-29)
-- https://commons.wikimedia.org/wiki/File:Tijuana_Twin_Towers.jpg (checked 2026-12-29)
-
-### Estadio Caliente
-
-The field and stands use separate local origins. Three side buildings use mapped outlines (© OpenStreetMap contributors, ODbL 1.0). Seat banks, light masts, aisles and stand heights are illustrative. No advertising or team insignia are reproduced.
-
-- https://www.xolos.com.mx/mas/club/estadio (checked 2026-12-29)
-- https://commons.wikimedia.org/wiki/File:Estadio_Caliente.JPG (checked 2026-12-29)
-
-## Original landmark models
-
-The five procedural designs are original work. The [model source](https://github.com/chekos/baja-california-3d/blob/5e82310c990ddfd53638c0f4e93708fc92f4a16e/models/tijuana.mjs) is licensed under MIT. The surrounding map and underlying OpenStreetMap geometry remain subject to ODbL 1.0. Photographs, diagrams and published renderings served as references only. No pixels or textures from them are included.
-
-MIT License
-
-Copyright (c) 2026 Baja California 3D contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Estadio Caliente uses four plain native sections of one structure. The exterior follows OSM `w415386530`. The central opening follows pitch `w224519515` with a 2 m display margin. The 18 m stand height is illustrative. Both ways were checked on 2026-12-30. The sports area is tagged as leisure in OSM, so it is counted here once in addition to the base building extract, with an estimated height.
