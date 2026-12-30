@@ -2,61 +2,42 @@
 
 Map: OpenCities, © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL 1.0.
 Extract by OpenStreetMap France, 2026-12-23T02:18:51Z. The study area covers part of the urban locality.
-Model dimensions are visual estimates unless the reference documents a height. Recorded OSM heights may also be estimates.
+Vertical dimensions are estimates except where a specific source is given. Recorded OSM heights may also be estimates.
 Terrain adapted from Mapzen Terrain Tiles via AWS. Fuente: INEGI, Relieve continental, 2016.
 USGS 3DEP, GMTED2010 and SRTM, NOAA ETOPO1. Terrain was resampled independently of INEGI.
-The display grid levels the foundations of authored models and blends into the original samples over two cells.
+The original display grid levels landmark foundations and blends into the surrounding samples over two cells.
 The shoreline sets the display water surface to zero. Negative coastal land samples are shown at zero. No depths or tides are modeled.
-OpenStreetMap supplies 1 pier centerlines. Drawn as 6 m map strokes. Their widths are symbolic. Closed pier outlines retain their mapped widths.
-OSM tree points remain. Generated tree symbols are excluded from the modeled foundations.
+The pier centerline is a symbolic 6 m map stroke. Their widths are symbolic. Closed pier outlines retain their mapped widths.
+Mapped tree points remain. Generated tree symbols avoid the original landmark sites.
 
-## Landmark references
+## Reproducible map data
 
-### Hotel Rosarito
+The [source selection](https://github.com/chekos/baja-california-3d/blob/6f4181b0a9718dc08b2d3de2b0494592d437437f/review/opencities-revision/osm/playas-de-rosarito.json) gives each public way, its coordinates and the 2020 population tag on node/3602376339. Checked 2026-12-30.
+OpenStreetMap France distributed the [Baja California extract](https://download.openstreetmap.fr/extracts/north-america/mexico/).
+Its SHA-256 is `bdde371391c161bc33e26e920392005ae5b508d55f1b9d0ae4a7332f58149458`. The distributor rotates the latest file.
+The official street and about commands read this extract. The read date records processing. Hours and addresses can change.
+Linked records were checked via [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) under CC0. No website or official record was added to the building panel by that step.
 
-A study of the ocean side, with three named towers, stepped arcades, a seafront pavilion and the older entrance wing. The mapped hotel boundary and L-shaped footprint set the axis. Published room listings give 17 floors for Pacífico, eight for Coronado and three for Playas. The ten-floor OSM tag for the L is preserved separately. The northern volume uses the length and position of Microsoft detection m02301322300175704 in the pinned tile. Estimates cover all heights, gardens and secondary volumes. No logo or mural is reproduced. The map retains the historical pier line. The damaged outer span was closed in December 2026. No current access claim is made.
+## Landmark geometry
 
-- https://www.rosaritobeachhotel.com/100-years (checked 2026-12-29)
-- https://www.rosaritobeachhotel.com/rooms-suites (checked 2026-12-29)
-- https://commons.wikimedia.org/wiki/File:Rosarito_Beach_Hotel_and_Pier.jpg (checked 2026-12-29)
-- https://commons.wikimedia.org/wiki/File:Rosarito_Beach_Hotel.jpg (checked 2026-12-29)
-- https://commons.wikimedia.org/wiki/File:Rosarito_Beach,_Baja_California,_Mexico.jpg (checked 2026-12-29)
-- https://commons.wikimedia.org/wiki/File:Rosarito_Beach,B.C.Mexico._-_panoramio.jpg (checked 2026-12-29)
-- https://zetatijuana.com/2026/11/hotel-rosarito-demolera-75-de-su-muelle-por-danos-del-oleaje/ (checked 2026-12-29)
-- https://www.bajatimes.com.mx/2026/12/04/rosarito-beach-hotel-to-keep-part-of-its-pier-open-to-the-public/ (checked 2026-12-29)
+All section outlines use the referenced OSM ways. Neutral colors and renderer window styles are schematic. No third-party photograph, texture, logo or artwork is included.
+The building totals count unique mapped structures and supplemental outlines. Multiple parts of a single structure share one ID. Contributed sections replace their base building at display time. They do not add another building.
 
-### Mercado de Artesanías
+- Acceso del Hotel Rosarito (`w561630241`). The mapped entrance wing as a plain extrusion. Height is the base map estimate.
+- Hotel Rosarito · A (`w563942702`). Plain extrusion. The L-shaped outline has ten mapped levels. Other heights are generic estimates. No tower names are inferred from room listings.
+- Hotel Rosarito · B (`w563942704`). Plain extrusion. The L-shaped outline has ten mapped levels. Other heights are generic estimates. No tower names are inferred from room listings.
+- Hotel Rosarito · C (`w563942707`). Plain extrusion. The L-shaped outline has ten mapped levels. Other heights are generic estimates. No tower names are inferred from room listings.
+- Palacio Municipal (`w558301231`). One outline from the OSM town hall. Height is approximate. Glazing, trim, ramps, palms, lettering and arches have been omitted.
+- Centro Acuático Rosarito (`w559596428`). One plain mapped envelope. Height is approximate. No trusses, translucent strips, tile or pool interior.
+
+### Hotel, park and market
+
+The hotel parcel is `w892985276`. Its entrance and three connected tour targets use the separate building ways above. Their individual names and floor counts are not inferred from marketing descriptions.
+The park uses the mapped paths and the original plain OSM buildings. A selection area follows path `w561346039` in park `w285604273`. No new cultural centre or historic stage is reconstructed. This map may predate recent work.
 
 The market outline and pedestrian ways w563960070, w563960072, w563960074, w563960076, w563960080, w563960083 and w563960085 establish a grid of walkable corridors. The eastern opening faces Boulevard Benito Juárez. Stall divisions, low roofs and placement of merchandise are illustrative. Mapped commercial buildings along the south edge stay in the base layer. All colors and textile details are original.
 
-- https://ecosderosarito.com/repuntan-ventas-en-mercado-de-artesanias/ (checked 2026-12-29)
-- https://www.elimparcial.com/tij/rosarito/2022/09/23/disminuyen-ventas-de-mercado-de-artesanias-de-rosarito/ (checked 2026-12-29)
-- https://tijuanaenruta.com/es/que-hacer/mercado-de-artesanias-rosarito (checked 2026-12-29)
-
-### Parque Abelardo L. Rodríguez
-
-A study of the earlier arrangement. The three OSM building ways were edited in February 2018. The old Centro cultural, Teatro del pueblo and the unnamed northern wing appear here as simple massing. Twelve mapped walks (w561346038 through w561346049) define the garden beds. Detections m02301322300087948 and m02301322300196330 reinforce the location of the theater and cultural wing. The positions of benches, trees and open stage furnishings are illustrative. Heights, the theater opening and all elevations are inferred. A recent cultural center project affects this site. Site review is needed before representing the new buildings or their uses.
-
-- https://imacrosarito.wixsite.com/archivorosarito/post/cemac-un-antecedente-del-desarrollo-art%C3%ADstico-y-cultural-de-playas-de-rosarito (checked 2026-12-29)
-- https://www.rosarito.gob.mx/archivo_nuevo/2026-04/06-enero-2026%2C-1120058826000004%2C-informacion-del-parque-abelardo-l.-rodriguez..pdf#page=4 (checked 2026-12-29)
-- https://ecosderosarito.com/reactivan-biblioteca-del-parque-abelardo-l-rodriguez/ (checked 2026-12-29)
-- https://ecosderosarito.com/prepara-ayuntamiento-festival-cultural-de-apertura-del-nuevo-centro-cultural-rosarito/ (checked 2026-12-29)
-
-### Palacio Municipal
-
-The six shallow arches on the projecting central front and the offset arched window follow the open 2021 view. The indexed April 2026 cover description identifies blue glass, wine trim, an entrance ramp, palms and the lettering. The institutional emblem is omitted. The modeled entrance faces the larger parking setback next to Calle Páramo. Its orientation, the hidden entrance area, rear, wings, roof and all vertical dimensions need verification. The source estimate for the building is not a surveyed height.
-
-- https://commons.wikimedia.org/wiki/File:Palacio_municipal_Playas_de_Rosarito.png (checked 2026-12-29)
-- https://www.rosarito.gob.mx/archivo_nuevo/2022-02/22-de-octubre-del-2021%2C-020058821000038%2C-informacion-de-oficialia-mayor.pdf#page=7 (checked 2026-12-29)
-- https://ecosderosarito.com/wp/wp-content/uploads/2026/04/ECOS-2038.pdf#page=1 (checked 2026-12-29)
-
-### Centro Acuático Rosarito
-
-The semi-Olympic pool, wading pool and service areas are listed in the municipal works report. Its indexed photo descriptions identify triangular trusses, translucent strips, flags, blue tile, starting platforms and bleachers. The 2010 report and directory support 25 m. The directory reports six lanes. Lane width, water depth, the axes and spacing of the pools, entrance location, exterior materials, roof pitch, interior details and total height are display estimates. No club insignia, personal or contact information, or reference image is included.
-
-- https://www.rosarito.gob.mx/archivo_nuevo/2023-08/informe-del-programa-de-obra-al-segundo-trimestre-2023.pptx.pdf#page=6 (checked 2026-12-29)
-- https://rosaritoenlanoticia.blogspot.com/2010/09/ (checked 2026-12-29)
-- https://www.places2swim.com/locations/centro-acuatico-rosarito-in-rosarito-mexico/ce484976-d2b0-482f-b3f0-e18d2b7f2e4f (checked 2026-12-29)
+The [original procedural market](https://github.com/chekos/baja-california-3d/blob/3b47d6b9585772e1a0bbe9cb7c372253eeac8386/models/playas-de-rosarito.mjs#L162-L241) is the only retained model. The market boundary and seven OSM paths above were independently checked against the source extract on 2026-12-30. The generic booths are illustrations. They do not identify individual vendors or reproduce an architect’s design. The artwork is MIT licensed. The underlying map is ODbL.
 
 ## Supplemental building outlines
 
@@ -103,9 +84,7 @@ NO DATA PROVIDER SHALL HAVE ANY LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, 
 
 5.4. "Results" means any outcome obtained by computational analysis of Data, including for example machine learning models and models' insights.
 
-## Original landmark models
-
-The five procedural designs are original work. The [model source](https://github.com/chekos/baja-california-3d/blob/3b47d6b9585772e1a0bbe9cb7c372253eeac8386/models/playas-de-rosarito.mjs) is licensed under MIT. The surrounding map and underlying OpenStreetMap geometry remain subject to ODbL 1.0. Photographs, diagrams and published renderings served as references only. No pixels or textures from them are included.
+## License for the procedural market
 
 MIT License
 

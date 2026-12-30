@@ -1,3 +1,3 @@
 # Playas de Rosarito
 
-A coastal map captures a dated shoreline. Distinguish the historical alignment of the Rosarito Beach Hotel pier from the restricted outer section reported in December 2026. Neither a linear symbol nor a footprint indicates public access. The state arts center on Paseo de la Cascada lies south of the map. A culture office near City Hall is a different site.
+The mapped hotel parcel covers considerably more ground than its buildings. Anchor the tour at the entrance and include the separate hotel outlines as other clickable parts. The mapped park paths and market aisles are distinct from the building outlines. The municipal and aquatic buildings use plain envelopes with no details inferred from picture descriptions.
