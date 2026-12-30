@@ -7,7 +7,7 @@ Terrain adapted from Mapzen Terrain Tiles via AWS. Fuente: INEGI, Relieve contin
 USGS 3DEP, GMTED2010 and SRTM, NOAA ETOPO1. Terrain was resampled independently of INEGI.
 The original display grid levels landmark foundations and blends into the surrounding samples over two cells.
 The shoreline sets the display water surface to zero. Negative coastal land samples are shown at zero. No depths or tides are modeled.
-The pier centerline is a symbolic 6 m map stroke. Their widths are symbolic. Closed pier outlines retain their mapped widths.
+The pier centerline is a symbolic 6 m map stroke. Closed pier outlines retain their mapped widths.
 Mapped tree points remain. Generated tree symbols avoid the original landmark sites.
 
 ## Reproducible map data
@@ -16,7 +16,7 @@ The [source selection](https://github.com/chekos/baja-california-3d/blob/6f4181b
 OpenStreetMap France distributed the [Baja California extract](https://download.openstreetmap.fr/extracts/north-america/mexico/).
 Its SHA-256 is `bdde371391c161bc33e26e920392005ae5b508d55f1b9d0ae4a7332f58149458`. The distributor rotates the latest file.
 The official street and about commands read this extract. The read date records processing. Hours and addresses can change.
-Linked records were checked via [Wikidata](https://www.wikidata.org/wiki/Wikidata:Licensing) under CC0. No website or official record was added to the building panel by that step.
+The building information comes from OSM. No linked Wikidata records were available in the facts file for this extract.
 
 ## Landmark geometry
 
@@ -24,9 +24,9 @@ All section outlines use the referenced OSM ways. Neutral colors and renderer wi
 The building totals count unique mapped structures and supplemental outlines. Multiple parts of a single structure share one ID. Contributed sections replace their base building at display time. They do not add another building.
 
 - Acceso del Hotel Rosarito (`w561630241`). The mapped entrance wing as a plain extrusion. Height is the base map estimate.
-- Hotel Rosarito · A (`w563942702`). Plain extrusion. The L-shaped outline has ten mapped levels. Other heights are generic estimates. No tower names are inferred from room listings.
-- Hotel Rosarito · B (`w563942704`). Plain extrusion. The L-shaped outline has ten mapped levels. Other heights are generic estimates. No tower names are inferred from room listings.
-- Hotel Rosarito · C (`w563942707`). Plain extrusion. The L-shaped outline has ten mapped levels. Other heights are generic estimates. No tower names are inferred from room listings.
+- Hotel Rosarito · A (`w563942702`). Plain extrusion. The height is a generic estimate. No tower names are inferred from room listings.
+- Hotel Rosarito · B (`w563942704`). Plain extrusion. The height is a generic estimate. No tower names are inferred from room listings.
+- Hotel Rosarito · C (`w563942707`). Plain extrusion. The L-shaped outline has ten mapped levels. Its height is estimated from the level count. No tower names are inferred from room listings.
 - Palacio Municipal (`w558301231`). One outline from the OSM town hall. Height is approximate. Glazing, trim, ramps, palms, lettering and arches have been omitted.
 - Centro Acuático Rosarito (`w559596428`). One plain mapped envelope. Height is approximate. No trusses, translucent strips, tile or pool interior.
 

@@ -5,7 +5,7 @@
   "shapeSources": [
     "https://github.com/chekos/baja-california-3d/blob/6f4181b0a9718dc08b2d3de2b0494592d437437f/review/opencities-revision/osm/playas-de-rosarito.json"
   ],
-  "notes": "Plain extrusion. The L-shaped outline has ten mapped levels. Other heights are generic estimates. No tower names are inferred from room listings.",
+  "notes": "Plain extrusion. The height is a generic estimate. No tower names are inferred from room listings.",
   "sections": [
     {
       "outline": [
