@@ -39,6 +39,10 @@ The market outline and pedestrian ways w563960070, w563960072, w563960074, w5639
 
 The [original procedural market](https://github.com/chekos/baja-california-3d/blob/3b47d6b9585772e1a0bbe9cb7c372253eeac8386/models/playas-de-rosarito.mjs#L162-L241) is the only retained model. The market boundary and seven OSM paths above were independently checked against the source extract on 2026-12-30. The generic booths are illustrations. They do not identify individual vendors or reproduce an architect’s design. The artwork is MIT licensed. The underlying map is ODbL.
 
+## Street coverage
+
+One label describes a furniture service instead of the mapped shop and was omitted. The remaining 144 records come from the street command.
+
 ## Supplemental building outlines
 
 Microsoft Global ML Building Footprints. Only open data was used.

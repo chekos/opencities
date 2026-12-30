@@ -65,7 +65,6 @@
 {"id":"n4726624292","name":"Expendio bimbo","kind":"bakery","at":[32.36604,-117.05362]},
 {"id":"n5243356921","name":"Comida Mexicana","kind":"fast_food","at":[32.35793,-117.0471],"cuisine":"diner;pancake;mexican","address":"Calle Veracruz","hours":"Mo-Sa 16:00-22:00"},
 {"id":"n5243356922","name":"Gorditas EL TIO","kind":"fast_food","at":[32.36643,-117.05423],"cuisine":"mexican","hours":"Mo-Su 08:00-15:00"},
-{"id":"n5243356924","name":"Carpentry shop. Rustic furniture custom made. New & old style finishes","kind":"car_repair","at":[32.35999,-117.05391]},
 {"id":"n5246133524","name":"Comida China Yi Heing","kind":"restaurant","at":[32.36745,-117.06081],"hours":"Mo-Su 10:00-21:00"},
 {"id":"n5246140221","name":"Mercado Y Abarrotes Cachanilla","kind":"butcher","at":[32.35769,-117.049],"address":"Calle Veracruz","hours":"Mo-Su 07:00-22:00"},
 {"id":"n5274218721","name":"Autopartes Estrada ProOne","kind":"car_parts","at":[32.38421,-117.05643]},
