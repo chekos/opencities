@@ -23,14 +23,14 @@ The building totals count unique mapped structures and supplemental outlines. Mu
 
 - La Bola del CECUT (`w32455876`). Round cinema on the mapped site. The CECUT manual describes its spherical form. The diameter, rise, top and sand tone are illustrative. No facade, stair or image is reproduced.
   [Shape reference](https://www.cecut.gob.mx/oit/pdf/manual_organizacion_.pdf) checked 2026-12-30.
-- Centro Cultural Tijuana (`w511176426`). The main mapped outline with its approximate builder height. Neutral styling.
+- Centro Cultural Tijuana (`w511176426`). The main hall excludes the separate museum and El Cubo outlines. The height is approximate.
 - Museo de las Californias (`w685729074`). Mapped museum outline. Height and finish are schematic.
 - El Cubo (`w685729073`). Single block on the mapped outline. The height is an estimate.
 - Casa de la Cultura (`w743075883`). The mapped outline of the former school. Height and finish are approximate. No architectural ornament.
 - Torre de Agua Caliente (`w972113425`). A cross-shaped base and a plain shaft. The heights and shaft radius are estimates. This is separate from Las Torres.
-- Grand Hotel Tijuana (`w484667407`). One extrusion per mapped tower. The published architectural height of 89.9 m takes precedence over the 110 m OSM tag. Window styling is symbolic.
+- Grand Hotel Tijuana (`w484667407`). One extrusion per mapped tower above the 20 m OSM podium. The published architectural height of 89.9 m takes precedence over the 110 m OSM tag. Window styling is symbolic.
   [Architectural height](https://www.skyscrapercenter.com/building/grand-hotel-tijuana/49076) checked 2026-12-30.
-- Torres de Aguacaliente (`w413771906`). One extrusion per mapped tower. The published architectural height of 89.9 m takes precedence over the 110 m OSM tag. Window styling is symbolic.
+- Torres de Aguacaliente (`w413771906`). One extrusion per mapped tower above the 20 m OSM podium. The published architectural height of 89.9 m takes precedence over the 110 m OSM tag. Window styling is symbolic.
   [Architectural height](https://www.skyscrapercenter.com/building/torres-de-aguacaliente/49075) checked 2026-12-30.
 
 Estadio Caliente uses four plain native sections of one structure. The exterior follows OSM `w415386530`. The central opening follows pitch `w224519515` with a 2 m display margin. The 18 m stand height is illustrative. Both ways were checked on 2026-12-30. The sports area is tagged as leisure in OSM, so it is counted here once in addition to the base building extract, with an estimated height.
